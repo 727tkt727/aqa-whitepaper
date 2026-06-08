@@ -1,41 +1,41 @@
-# AQA
+# AQA Documentation
 
 ## Cryptoize the World
 
-**Maximize Human Potential with Blockchain Technology**
+> **Maximize Human Potential with Blockchain Technology**
 
 AQA is building an RWA ecosystem to crypto-enable everyday life. We realize a world where crypto holders can purchase anything.
 
----
-
-## Core Vision
-
-ALL ASSETS ARE CRYPTO-ENABLED AND INTERCHANGEABLE VIA THE AQA MAINFRAME.
+{% hint style="info" %}
+**ALL ASSETS ARE CRYPTO-ENABLED AND INTERCHANGEABLE VIA THE AQA MAINFRAME.**
+{% endhint %}
 
 ---
 
-## Asset Matrix
+## このドキュメントについて
 
-AQA operates across four asset categories:
+本サイトはAQA Foundationの公式ドキュメントハブです。マニフェスト・アセットマトリクス・トークン情報など、AQAエコシステムの一次情報をまとめています。
 
-| Category | Type | Description |
-|---|---|---|
-| **COMPUTE_TOKENS** | Liquidity Digital | Dynamic resource with highest velocity computational fuel |
-| **DECENTRALIZED_CRYPTO** | Spatial Digital | Cyber infrastructure and sovereign network ledger base |
-| **METALLIC_RESERVES** | Liquidity Physical | Static resource with zero velocity physical storage |
-| **REAL_ESTATE_RWA** | Spatial Physical | Physical infrastructure providing tangible real-world yield |
-
----
-
-## Resources
-
-- [Whitepaper](https://about.aqa3.io/)
-- [Gate.io Chart](https://about.aqa3.io/)
-- [CoinMarketCap](https://about.aqa3.io/)
-- [X (Twitter)](https://about.aqa3.io/)
-- [Telegram](https://about.aqa3.io/)
-- [Medium](https://about.aqa3.io/)
+| ページ | 内容 |
+|---|---|
+| [マニフェスト](manifesto.md) | AQAの理念・起源・パートナーシップ |
+| [アセットマトリクス](matrix.md) | 4象限資産分類・AQA Digital City・Citizenship NFT |
+| [ホワイトペーパー](whitepaper.md) | トークン情報・エアドロップ・エコシステム機能 |
 
 ---
 
-*M2M_MATRIX_ONLINE // CORE_RESERVE_ACTIVE // © 2026 AQA FOUNDATION*
+## クイックリンク
+
+| リソース | URL |
+|---|---|
+| 公式LP | [about.aqa3.io](https://about.aqa3.io/) |
+| Gate.io チャート | [AQA/USDT](https://www.gate.io/trade/AQA_USDT) |
+| CoinMarketCap | [currencies/aqa](https://coinmarketcap.com/currencies/aqa/) |
+| X (Twitter) | [@AQA314](https://x.com/AQA314) |
+| Telegram | [AQAFoundation](https://t.me/AQAFoundation) |
+| Medium | [@aqa3](https://medium.com/@aqa3) |
+| フォーラム | [aqa3.io](https://aqa3.io/) |
+
+---
+
+*M2M\_MATRIX\_ONLINE // CORE\_RESERVE\_ACTIVE // © 2026 AQA FOUNDATION*
