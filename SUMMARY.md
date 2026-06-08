@@ -1,6 +1,6 @@
-# Summary
+# Table of contents
 
-* [AQAについて](README.md)
+* [AQA](README.md)
 
 ## ドキュメント構成
 
