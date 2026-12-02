@@ -33,7 +33,7 @@ The following design features are structural to the program:
 
 ### 3.2.2 Eligibility and Excluded Jurisdictions
 
-The Holder Benefit Program is not available to residents of excluded jurisdictions, including, without limitation, **Japan, the United States, and mainland China**, or to residents of any other jurisdiction in which participation would require a registration, license, or authorization that the issuer does not hold. The issuer may add further jurisdictions to the excluded list at any time where required or prudent under applicable law. Jurisdiction of residence is verified through KYC, and users are responsible for the accuracy of the information they provide.
+The Holder Benefit Program is not available to residents of excluded jurisdictions, including, without limitation, **the United States, mainland China, and Japan**, or to residents of any other jurisdiction in which participation would require a registration, license, or authorization that the issuer does not hold. The issuer may add further jurisdictions to the excluded list at any time where required or prudent under applicable law. Jurisdiction of residence is verified through KYC, and users are responsible for the accuracy of the information they provide.
 
 ## 3.3 Nature of the Benefit — What the Program Is and Is Not
 
