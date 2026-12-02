@@ -1,1 +1,12 @@
-site: {title: "AQA White Paper 2026 Edition", structure: [{type: space, key: whitepaper, title: "AQA White Paper 2026 Edition", path: whitepaper, default: true, content: {directory: ./docs, language: en}}]}
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+site:
+  title: AQA White Paper 2026 Edition
+  structure:
+    - type: space
+      key: whitepaper
+      title: AQA White Paper 2026 Edition
+      path: whitepaper
+      default: true
+      content:
+        directory: ./docs
+        language: en
