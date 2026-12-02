@@ -23,7 +23,7 @@ Phase 0 is deliberately designed to remain outside the scope of activities requi
 - The **sale of AI compute credits** is the sale of prepaid access to a computational service, structured to comply with applicable rules on prepaid services and consumer protection.
 - The **Holder Benefit Program** is a discretionary service-level courtesy applied to the fee component of such purchases. It is not a financial return, not a right attached to the token, and not an inducement to purchase the token (Section 3.3).
 - Phase 0 involves **no operation of an exchange, no brokerage, no custody of client assets, and no issuance of securities** in any jurisdiction.
-- Participation is gated by KYC with jurisdiction-of-residence verification, and residents of excluded jurisdictions — including, without limitation, Japan, the United States, and mainland China — are not eligible.
+- Participation is gated by KYC with jurisdiction-of-residence verification, and residents of excluded jurisdictions — including, without limitation, the United States, mainland China, and Japan — are not eligible.
 
 ## 5.4 Phase 1 Onward — Licensing
 
@@ -45,4 +45,4 @@ All public communications concerning the platform, the AQA token, or the Holder 
 
 ## 5.7 Jurisdictional Disclaimers
 
-This whitepaper and all materials provided by AQA do not constitute, and shall not be construed as, an offer, solicitation, or invitation to engage in financial-instruments transactions, crypto-asset transactions, digital-asset services, or any analogous regulated activity directed at residents of any jurisdiction in which such activity would be unlawful, including residents of Japan, the United States, and mainland China. AQA holds no registration in such jurisdictions. Persons who access AQA materials or services do so at their own initiative and are solely responsible for compliance with the laws of their own jurisdiction, including tax law.
+This whitepaper and all materials provided by AQA do not constitute, and shall not be construed as, an offer, solicitation, or invitation to engage in financial-instruments transactions, crypto-asset transactions, digital-asset services, or any analogous regulated activity directed at residents of any jurisdiction in which such activity would be unlawful, including residents of the United States, mainland China, and Japan. AQA holds no registration in such jurisdictions. Persons who access AQA materials or services do so at their own initiative and are solely responsible for compliance with the laws of their own jurisdiction, including tax law.

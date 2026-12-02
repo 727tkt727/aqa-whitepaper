@@ -12,8 +12,6 @@ AQA is building an RWA ecosystem to crypto-enable everyday life. We realize a wo
 
 *A Utility-First, Compliance-by-Design Real-World Asset Ecosystem*
 
-**Version 1.1**
-
 This whitepaper describes the design of the AQA ecosystem in structural terms. It deliberately does not state numeric parameters, name jurisdictions or licenses, or identify prospective partners. Those matters are addressed in the separate documentation described herein, and are disclosed upon confirmation rather than in advance. See Section 5.7 and Chapter 8 for applicable disclaimers.
 
 {% hint style="warning" %}
