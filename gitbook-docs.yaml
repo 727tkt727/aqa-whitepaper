@@ -1,1 +1,1 @@
-site: {title: "AQA White Paper 2026 Edition", structure: [{type: space, key: whitepaper, title: "AQA White Paper 2026 Edition", content: {directory: ./docs}}]}
+site: {title: "AQA White Paper 2026 Edition", structure: [{type: space, key: whitepaper, title: "AQA White Paper 2026 Edition", path: whitepaper, content: {directory: ./docs}}]}
